@@ -1,731 +1,389 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); })(window,document,'script','dataLayer','GTM-MJLGQBQX');</script>
-<!-- End Google Tag Manager -->
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Gustavo Negromonte | Urologista em Campina Grande</title>
-<meta name="description" content="Cirurgia robótica, HoLEP e tratamento de cálculo renal com técnicas minimamente invasivas. Dr. Gustavo Negromonte, urologista em Campina Grande - PB.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23343434'/%3E%3Ctext x='32' y='42' font-family='Arial, sans-serif' font-size='28' font-weight='800' fill='%23839DAA' text-anchor='middle'%3EGN%3C/text%3E%3C/svg%3E">
-<style>
-/* ---------- Fonte (self-hosted, substitui Google Fonts) ---------- */
-@font-face {
-  font-family: 'Manrope';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url('assets/fonts/manrope-var.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-/* ---------- Tokens ---------- */
-:root {
-  --bg: #F5F5F5;
-  --bg-alt: #EDEDED;
-  --dark: #343434;
-  --dark-2: #2A2A2A;
-  --muted: #6E7F87;
-  --accent: #839DAA;
-  --border: #DCDCDC;
-  --footer-muted: #A9A9A9;
-  --footer-border: #3F3F3F;
-  --footer-fine: #7A7A7A;
-  --font: 'Manrope', sans-serif;
-}
-
-* { box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--dark);
-  font-family: var(--font);
-  overflow-x: hidden;
-}
-
-a { color: var(--muted); text-decoration: none; }
-a:hover { color: var(--dark); }
-
-h1, h2 { text-wrap: pretty; }
-
-img { max-width: 100%; }
-
-/* ---------- Buttons ---------- */
-.btn {
-  display: inline-block;
-  font-weight: 700;
-  border-radius: 999px;
-  white-space: nowrap;
-  transition: background-color 0.2s ease, color 0.2s ease;
-  border: none;
-  cursor: pointer;
-  font-family: inherit;
-}
-
-.btn-dark {
-  background: var(--dark);
-  color: var(--bg);
-  padding: 13px 24px;
-  font-size: 14px;
-}
-.btn-dark:hover { background: var(--muted); color: var(--bg); }
-
-.btn-accent {
-  background: var(--accent);
-  color: var(--dark);
-  padding: 15px 30px;
-  font-size: 15px;
-}
-.btn-accent:hover { background: var(--bg); color: var(--dark); }
-
-.btn-lg { padding: 17px 34px; font-size: 16px; }
-.btn-sm { padding: 13px 24px; font-size: 14px; align-self: flex-start; }
-
-/* ---------- Shared layout helpers ---------- */
-.section-inner { max-width: 1200px; margin: 0 auto; }
-.eyebrow {
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 14px;
-}
-.eyebrow-light { color: var(--accent); }
-.center { text-align: center; }
-.light { color: var(--bg); }
-
-/* ---------- Header ---------- */
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  background: rgba(245, 245, 245, 0.92);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
-}
-
-.header-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 14px clamp(16px, 5vw, 32px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: clamp(10px, 3vw, 20px);
-}
-
-.logo {
-  font-size: 19px;
-  line-height: 1.1;
-  color: var(--dark);
-  flex-shrink: 0;
-}
-.logo:hover { color: var(--dark); }
-.logo-first { font-weight: 800; color: var(--dark); }
-.logo-last { font-weight: 500; color: var(--muted); }
-
-.nav-desktop {
-  display: flex;
-  gap: clamp(12px, 3vw, 28px);
-  flex-wrap: wrap;
-  justify-content: center;
-  flex: 1;
-}
-.nav-desktop a {
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--dark);
-}
-
-.header-cta { flex-shrink: 0; }
-
-.menu-toggle {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 5px;
-  width: 40px;
-  height: 40px;
-  background: transparent;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 0 9px;
-  flex-shrink: 0;
-}
-.menu-toggle span {
-  display: block;
-  width: 100%;
-  height: 2px;
-  background: var(--dark);
-  border-radius: 2px;
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-.mobile-menu {
-  border-top: 1px solid var(--border);
-  padding: 18px clamp(16px, 5vw, 32px) 22px;
-}
-.mobile-menu nav {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-.mobile-menu nav a {
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--dark);
-  padding: 10px 4px;
-  border-bottom: 1px solid var(--border);
-}
-.mobile-menu nav a:last-child { border-bottom: none; }
-
-@media (max-width: 860px) {
-  .nav-desktop { display: none; }
-  .menu-toggle { display: flex; }
-}
-@media (min-width: 861px) {
-  .mobile-menu { display: none !important; }
-}
-
-/* ---------- Hero ---------- */
-.hero {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: clamp(40px, 8vw, 64px) clamp(20px, 6vw, 32px) clamp(48px, 8vw, 80px);
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: clamp(32px, 6vw, 56px);
-  align-items: center;
-}
-.hero h1 {
-  font-size: 44px;
-  line-height: 1.12;
-  font-weight: 800;
-  color: var(--dark);
-  margin: 0 0 22px;
-}
-.hero-sub {
-  font-size: 17px;
-  line-height: 1.5;
-  color: var(--muted);
-  font-weight: 600;
-  margin: 0 0 20px;
-}
-.hero-microcopy {
-  margin-top: 14px;
-  font-size: 14px;
-  color: var(--muted);
-  font-weight: 600;
-}
-.hero-media { position: relative; }
-.hero-media-backdrop {
-  position: absolute;
-  inset: -18px;
-  background: var(--accent);
-  border-radius: 28px;
-  opacity: 0.35;
-  transform: rotate(-2deg);
-  z-index: 0;
-}
-.hero-img {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  height: clamp(240px, 48vw, 460px);
-  object-fit: cover;
-  object-position: top center;
-  border-radius: 24px;
-  display: block;
-  box-shadow: 0 30px 60px -20px rgba(52, 52, 52, 0.35);
-}
-
-/* ---------- Vantagens ---------- */
-.vantagens {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: clamp(16px, 4vw, 24px) clamp(20px, 6vw, 32px) clamp(56px, 10vw, 88px);
-}
-.vantagens h2 {
-  font-size: clamp(26px, 3.2vw, 36px);
-  font-weight: 800;
-  color: var(--dark);
-  margin: 0 0 24px;
-  line-height: 1.3;
-}
-.lede {
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--dark);
-  opacity: 0.85;
-  margin: 0 auto 12px;
-  max-width: 62ch;
-}
-.lede-strong {
-  font-size: clamp(19px, 2.4vw, 22px);
-  line-height: 1.45;
-  font-weight: 800;
-  opacity: 1;
-  margin: clamp(20px, 5vw, 28px) auto clamp(32px, 6vw, 44px);
-  text-wrap: balance;
-}
-.vantagens-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 28px;
-  margin-bottom: 44px;
-}
-.vantagem-num { font-size: 32px; font-weight: 800; color: var(--accent); margin-bottom: 10px; }
-.vantagem-title { font-size: 17px; font-weight: 700; color: var(--dark); margin-bottom: 8px; }
-.vantagem-item p { font-size: 15px; line-height: 1.6; color: var(--muted); margin: 0; }
-.vantagens-closing {
-  font-size: 17px;
-  line-height: 1.6;
-  color: var(--dark);
-  font-weight: 600;
-  margin: 0 auto;
-  max-width: 62ch;
-}
-
-/* ---------- Solucoes ---------- */
-.solucoes { background: var(--bg-alt); padding: clamp(56px, 10vw, 88px) clamp(20px, 6vw, 32px); }
-.section-heading { max-width: 640px; margin: 0 auto 56px; text-align: center; }
-.section-heading h2 { font-size: clamp(28px, 3.2vw, 38px); font-weight: 800; color: var(--dark); margin: 0 0 14px; }
-.section-heading p { font-size: 17px; color: var(--muted); font-weight: 600; margin: 0; }
-.solucoes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
-.solucao-card {
-  background: var(--bg);
-  border-radius: 20px;
-  padding: clamp(24px, 5vw, 36px) clamp(20px, 5vw, 30px);
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  border: 1px solid var(--border);
-  scroll-margin-top: 100px;
-}
-.solucao-card p { font-size: 16px; line-height: 1.6; color: var(--dark); margin: 0; flex: 1; }
-
-/* ---------- Institucional ---------- */
-.institucional { background: var(--dark); padding: clamp(56px, 10vw, 88px) clamp(20px, 6vw, 32px); }
-.institucional-inner {
-  max-width: 1000px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 48px;
-  align-items: center;
-}
-.institucional h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 800; margin: 0 0 22px; }
-.credenciais-list {
-  list-style: none;
-  margin: 0 0 30px;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.credenciais-list li {
-  font-size: 16px;
-  line-height: 1.55;
-  color: var(--bg-alt);
-  padding-left: 20px;
-  position: relative;
-}
-.credenciais-list li::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 8px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-.quote-box {
-  background: var(--muted);
-  border-radius: 20px;
-  padding: clamp(24px, 6vw, 40px);
-  text-align: center;
-}
-.quote-box p { font-size: 17px; line-height: 1.6; color: var(--bg); margin: 0; font-weight: 600; }
-
-/* ---------- Depoimentos ---------- */
-.depoimentos { padding: clamp(56px, 10vw, 88px) clamp(20px, 6vw, 32px); background: var(--bg); }
-.depoimentos h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 800; color: var(--dark); margin: 0 0 48px; }
-.depoimentos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
-.depoimento-card {
-  background: var(--bg-alt);
-  border-radius: 18px;
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.stars { color: var(--accent); font-size: 18px; letter-spacing: 2px; }
-.depoimento-card p { font-size: 15px; line-height: 1.55; color: var(--dark); margin: 0; flex: 1; }
-.iniciais { font-size: 13px; font-weight: 700; color: var(--muted); }
-.depoimentos-disclaimer { text-align: center; margin-top: 20px; font-size: 13px; color: var(--muted); }
-
-/* ---------- Localizacao ---------- */
-.localizacao { background: var(--bg-alt); padding: clamp(56px, 10vw, 88px) clamp(20px, 6vw, 32px); }
-.localizacao-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 40px;
-  align-items: stretch;
-}
-.localizacao-text { display: flex; flex-direction: column; justify-content: center; }
-.localizacao-text h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 800; color: var(--dark); margin: 0 0 18px; }
-.localizacao-text p { font-size: 17px; line-height: 1.6; color: var(--dark); margin: 0 0 28px; }
-.localizacao-text .btn { align-self: flex-start; }
-.mapa-frame {
-  border-radius: 20px;
-  overflow: hidden;
-  min-height: 320px;
-  box-shadow: 0 20px 50px -20px rgba(52, 52, 52, 0.25);
-}
-.mapa-frame iframe { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; }
-
-/* ---------- FAQ ---------- */
-.faq { padding: clamp(56px, 10vw, 88px) clamp(20px, 6vw, 32px); background: var(--bg); }
-.faq-inner { max-width: 780px; margin: 0 auto; }
-.faq h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 800; color: var(--dark); margin: 0 0 48px; }
-.faq-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 36px; }
-.faq-list-last { margin-bottom: 0; }
-.faq-item { background: var(--bg-alt); border-radius: 14px; overflow: hidden; }
-.faq-question {
-  width: 100%;
-  background: transparent;
-  border: none;
-  padding: 18px 22px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  cursor: pointer;
-  text-align: left;
-  font-family: inherit;
-}
-.faq-question span:first-child { font-size: 15px; font-weight: 700; color: var(--dark); }
-.faq-symbol { font-size: 20px; color: var(--muted); flex-shrink: 0; }
-.faq-answer { padding: 0 22px 20px; font-size: 15px; line-height: 1.6; color: var(--muted); }
-
-/* ---------- CTA Final ---------- */
-.cta-final { background: var(--dark); padding: clamp(56px, 10vw, 90px) clamp(20px, 6vw, 32px); text-align: center; }
-.cta-final-inner { max-width: 720px; margin: 0 auto; }
-.cta-final h2 { font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; color: var(--bg); margin: 0 0 24px; line-height: 1.3; }
-.cta-final p { font-size: 17px; color: var(--accent); font-weight: 600; margin: 0 0 32px; }
-
-/* ---------- Footer ---------- */
-.site-footer { background: var(--dark-2); padding: clamp(32px, 8vw, 48px) clamp(20px, 6vw, 32px); }
-.footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 32px;
-}
-.footer-name { font-size: 17px; font-weight: 800; color: var(--bg); margin-bottom: 8px; }
-.footer-text { font-size: 14px; color: var(--footer-muted); line-height: 1.7; }
-.footer-link:hover { color: var(--bg); }
-.footer-bottom {
-  max-width: 1200px;
-  margin: 32px auto 0;
-  padding-top: 24px;
-  border-top: 1px solid var(--footer-border);
-  font-size: 13px;
-  color: var(--footer-fine);
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Gustavo Negromonte · Urologia Oncológica e Cirurgia Robótica em Campina Grande</title>
+  <meta name="description" content="Cirurgia robótica da próstata, urologia oncológica, HoLEP e cálculo renal a laser em Campina Grande (PB). Dr. Gustavo Negromonte, CRM-PB 10410, RQE 9212.">
+  <meta property="og:title" content="Dr. Gustavo Negromonte · Urologia Oncológica e Cirurgia Robótica">
+  <meta property="og:description" content="Cirurgia urológica com tecnologia, precisão e cuidado, em Campina Grande.">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="theme-color" content="#f5f5f5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/desktop/f_0001.webp">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "name": "Dr. Gustavo Negromonte",
+    "medicalSpecialty": "Urologic",
+    "telephone": "+55 83 99946-3504",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Duque de Caxias, 523, Prata",
+      "addressLocality": "Campina Grande",
+      "addressRegion": "PB",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MJLGQBQX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
-<!-- HEADER -->
-<header class="site-header">
-  <div class="header-inner">
-    <a href="#topo" class="logo" aria-label="Dr. Gustavo Negromonte, página inicial">
-      <span class="logo-first">Dr. Gustavo</span><br>
-      <span class="logo-last">Negromonte</span>
-    </a>
-
-    <nav class="nav-desktop" aria-label="Navegação principal">
-      <a href="#solucoes">Soluções</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#depoimentos">Depoimentos</a>
-      <a href="#localizacao">Localização</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-
-    <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark header-cta">Agendar consulta</a>
-
-    <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu de navegação">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-
-  <div class="mobile-menu" id="mobileMenu" hidden>
-    <nav aria-label="Navegação mobile">
-      <a href="#solucoes">Soluções</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#depoimentos">Depoimentos</a>
-      <a href="#localizacao">Localização</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-  </div>
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Dr. Gustavo Negromonte, início">
+    <span class="marca-texto"><b>Dr. Gustavo</b> <span>Negromonte</span></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#procedimentos">Procedimentos</a>
+    <a href="#tecnologia">Tecnologia</a>
+    <a href="#sobre">Sobre</a>
+    <!-- FAQ oculto até validação do médico: <a href="#duvidas">Dúvidas</a> -->
+    <a href="#consultorio">Consultório</a>
+    <a class="menu-cta" data-whats target="_blank" rel="noopener">Agendar consulta</a>
+  </nav>
 </header>
 
-<main id="topo">
+<main>
 
-  <!-- HERO -->
-  <section class="hero" aria-label="Apresentação">
-    <div class="hero-text">
-      <h1>Cirurgia urológica não precisa significar dias de dor e semanas parado</h1>
-      <p class="hero-sub">Tecnologia robótica e técnicas minimamente invasivas para tratar próstata, câncer urológico e cálculo renal, com menos tempo de internação.</p>
-      <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark btn-lg">Agendar consulta</a>
-      <div class="hero-microcopy">Atendimento em Campina Grande</div>
-    </div>
-    <div class="hero-media">
-      <div class="hero-media-backdrop" aria-hidden="true"></div>
-      <img src="assets/dr-gustavo-hero.jpg" alt="Dr. Gustavo Negromonte em centro cirúrgico com sistema robótico" class="hero-img">
+  <!-- 01 · ABERTURA: o vídeo do sistema robótico toca com a rolagem -->
+  <section id="inicio" class="cine" style="--altura: 440vh">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta"></div>
+
+      <div class="momento" data-de="0" data-ate="0.3">
+        <div class="painel painel--vidro">
+          <h1 class="titulo-abertura">Cirurgia urológica com tecnologia, precisão e cuidado.</h1>
+          <p class="apoio">Cirurgia robótica e técnicas minimamente invasivas para o tratamento de doenças da próstata, câncer urológico e cálculos renais, em Campina Grande.</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.36" data-ate="0.62">
+        <div class="painel painel--vidro">
+          <p class="destaque">Instrumentos articulados e visão tridimensional ampliada.</p>
+          <p class="apoio">Cada movimento é comandado pelo cirurgião, do início ao fim.</p>
+        </div>
+      </div>
+      <div class="momento momento--centro" data-de="0.72" data-ate="1">
+        <div class="painel painel--vidro">
+          <p class="destaque">A técnica menos invasiva possível, para o seu caso.</p>
+          <a class="botao" data-whats target="_blank" rel="noopener">Agendar consulta</a>
+        </div>
+      </div>
+
+      <div class="cine-dica" aria-hidden="true"><span></span>role</div>
     </div>
   </section>
 
-  <!-- VANTAGENS -->
-  <section class="vantagens" aria-label="Vantagens da cirurgia minimamente invasiva">
-    <div class="eyebrow center">Vantagens da cirurgia minimamente invasiva</div>
-    <h2 class="center">O medo do pós-operatório não deveria pesar mais que a necessidade do tratamento</h2>
-    <p class="lede center">Muita gente convive com um problema urológico por mais tempo do que precisaria. Não por falta de diagnóstico, e sim pela imagem que carrega de como é uma cirurgia: corte grande, internação longa, semanas sem conseguir voltar à rotina.</p>
-    <p class="lede lede-strong center">Essa imagem não reflete mais a urologia atual.</p>
-
-    <div class="vantagens-grid">
-      <div class="vantagem-item">
-        <div class="vantagem-num">01</div>
-        <div class="vantagem-title">O corte não é mais o padrão</div>
-        <p>Técnicas robóticas e endoscópicas permitem operar por pequenas incisões ou sem corte externo, dependendo do procedimento. Menos trauma no tecido e menos sangramento.</p>
-      </div>
-      <div class="vantagem-item">
-        <div class="vantagem-num">02</div>
-        <div class="vantagem-title">A internação encolheu</div>
-        <p>O que antes exigia dias de hospital, hoje muitas vezes se resolve em horas ou em uma única noite internado, com alta e recuperação em casa.</p>
-      </div>
-      <div class="vantagem-item">
-        <div class="vantagem-num">03</div>
-        <div class="vantagem-title">Voltar à rotina não leva mais semanas</div>
-        <p>Menor trauma cirúrgico significa retorno mais rápido ao trabalho e à vida normal, sem o tempo de afastamento que a cirurgia tradicional exigia.</p>
-      </div>
-    </div>
-
-    <p class="vantagens-closing center">A decisão sobre tratar um problema urológico não deveria ser adiada pelo medo de uma cirurgia que, na prática, já mudou. A técnica certa reduz o que mais preocupa: dor, tempo de internação e tempo de afastamento.</p>
-  </section>
-
-  <!-- SOLUCOES -->
-  <section id="solucoes" class="solucoes">
-    <div class="section-inner">
-      <div class="section-heading">
-        <h2>Conheça as soluções avançadas em Urologia</h2>
-        <p>Cada procedimento é personalizado para garantir os melhores resultados com menor tempo de recuperação.</p>
-      </div>
-
-      <div class="solucoes-grid">
-        <div id="robotica" class="solucao-card">
-          <div class="eyebrow">Cirurgia Robótica</div>
-          <p>Recebeu um diagnóstico de câncer urológico e precisa decidir o tratamento? A cirurgia robótica trata com precisão, menos sangramento e recuperação mais rápida que a cirurgia aberta tradicional.</p>
-          <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark btn-sm">Agendar consulta</a>
-        </div>
-        <div id="holep" class="solucao-card">
-          <div class="eyebrow">HoLEP</div>
-          <p>Acorda de madrugada pra urinar ou sente que o remédio já não resolve? O HoLEP remove o tecido que obstrui a passagem da urina, sem cortes, com recuperação rápida.</p>
-          <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark btn-sm">Agendar consulta</a>
-        </div>
-        <div id="calculo-renal" class="solucao-card">
-          <div class="eyebrow">Cálculo Renal a Laser</div>
-          <p>Dor lombar recorrente ou cálculo que sempre volta? Tratamento minimamente invasivo que reduz a chance de recorrência.</p>
-          <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark btn-sm">Agendar consulta</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- INSTITUCIONAL -->
-  <section id="sobre" class="institucional">
-    <div class="institucional-inner">
-      <div>
-        <div class="eyebrow eyebrow-light">Dr. Gustavo Negromonte</div>
-        <h2 class="light">Formação e credenciais</h2>
-        <ul class="credenciais-list">
-          <li>Fellowship em Urologia Oncológica e Cirurgia Robótica, A.C.Camargo Cancer Center (2024)</li>
-          <li>CRM-PB 10410 / RQE 9212</li>
+  <!-- 02 · EVOLUÇÃO -->
+  <section id="evolucao" class="secao secao--video">
+    <img class="arte arte--direita" src="assets/img/instrumentos.webp" alt="" loading="lazy">
+    <div class="secao-grade">
+      <div class="painel revelar">
+        <span class="rotulo">02</span>
+        <h2>A cirurgia urológica mudou. O cuidado com cada caso, não.</h2>
+        <p>Técnicas robóticas, endoscópicas e a laser abriram caminhos menos invasivos para tratar doenças da próstata, tumores urológicos e cálculos renais. Em casos selecionados, isso significa:</p>
+        <ul class="lista-linhas">
+          <li><strong>Incisões pequenas</strong> ou nenhum corte externo, em procedimentos feitos pelo canal da uretra</li>
+          <li><strong>Menor trauma cirúrgico</strong> para os tecidos ao redor</li>
+          <li><strong>Possibilidade de recuperação mais rápida</strong>, conforme a condição clínica de cada paciente</li>
         </ul>
-        <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-accent">Agendar consulta</a>
-      </div>
-      <div class="quote-box">
-        <p>&ldquo;Decisão clínica baseada em evidência, com a técnica menos invasiva possível para cada caso.&rdquo;</p>
       </div>
     </div>
   </section>
 
-  <!-- DEPOIMENTOS -->
-  <section id="depoimentos" class="depoimentos">
-    <div class="section-inner">
-      <h2 class="center">O que dizem os pacientes</h2>
-      <div class="depoimentos-grid">
-        <div class="depoimento-card">
-          <div class="stars">★★★★★</div>
-          <p>Médico atencioso, com boa escuta e muito assertivo no tratamento. Recomendo muito.</p>
-          <div class="iniciais">C.D.</div>
-        </div>
-        <div class="depoimento-card">
-          <div class="stars">★★★★★</div>
-          <p>Médico competente, com anos de estudo em São Paulo. Minha família toda é paciente dele.</p>
-          <div class="iniciais">A.M.L.</div>
-        </div>
-        <div class="depoimento-card">
-          <div class="stars">★★★★★</div>
-          <p>Ótimo profissional! Sou muito grata a ele pela atenção com a nossa família e pela feliz realização da cirurgia do meu pai, realizada por suas mãos e as de Deus. Que Deus abençoe sempre, muitas felicidades pra ele e sua família.</p>
-          <div class="iniciais">M.O.</div>
-        </div>
-        <div class="depoimento-card">
-          <div class="stars">★★★★★</div>
-          <p>Cirurgia de cálculo renal com ótimo resultado. Profissional altamente competente, de parabéns.</p>
-          <div class="iniciais">M.F.</div>
-        </div>
+  <!-- 03 · PROCEDIMENTOS -->
+  <section id="procedimentos" class="secao secao--branca secao--procs">
+    <div class="painel painel--cabecalho painel--limpo revelar">
+      <span class="rotulo">03</span>
+      <h2>Procedimentos</h2>
+      <p>Quatro frentes de atuação cirúrgica. A indicação de cada uma depende de exames e de uma avaliação individual.</p>
+    </div>
+
+    <article class="proc revelar">
+      <div class="proc-visual">
+        <img class="arte arte--centro" src="assets/img/patient-cart.webp" alt="Braços robóticos de um sistema cirúrgico com instrumentos articulados" loading="lazy">
       </div>
-      <div class="depoimentos-disclaimer">Depoimentos de pacientes reais, com nomes abreviados para preservar a privacidade.</div>
+      <div class="painel proc-texto">
+        <span class="rotulo">03.1</span>
+        <h3>Cirurgia Robótica</h3>
+        <p>Tecnologia que permite ao cirurgião realizar procedimentos com instrumentos articulados e visualização tridimensional ampliada, podendo proporcionar menor trauma cirúrgico e recuperação mais rápida em casos selecionados.</p>
+        <p class="proc-nota">Utilizada, por exemplo, na prostatectomia radical para o câncer de próstata.</p>
+        <a class="botao botao--linha" data-whats data-msg="Olá, vim do site do Dr. Gustavo e gostaria de informações sobre uma consulta relacionada à cirurgia robótica." target="_blank" rel="noopener">Agendar consulta sobre cirurgia robótica</a>
+      </div>
+    </article>
+
+    <article class="proc proc--inverso revelar">
+      <div class="proc-visual">
+        <span class="proc-palavra" aria-hidden="true">HoLEP</span>
+      </div>
+      <div class="painel proc-texto">
+        <span class="rotulo">03.2</span>
+        <h3>HoLEP · Próstata aumentada</h3>
+        <p>Técnica endoscópica a laser utilizada para remover o tecido prostático que obstrui a passagem da urina, sem necessidade de incisões externas.</p>
+        <p class="proc-nota">Enucleação da próstata com laser de Holmium, indicada para a hiperplasia prostática benigna conforme avaliação.</p>
+        <a class="botao botao--linha" data-whats data-msg="Olá, vim do site do Dr. Gustavo e gostaria de informações sobre uma consulta relacionada à HoLEP (próstata aumentada)." target="_blank" rel="noopener">Agendar consulta sobre HoLEP</a>
+      </div>
+    </article>
+
+    <article class="proc revelar">
+      <div class="proc-visual">
+        <span class="proc-palavra" aria-hidden="true">Onco</span>
+      </div>
+      <div class="painel proc-texto">
+        <span class="rotulo">03.3</span>
+        <h3>Urologia Oncológica</h3>
+        <p>Avaliação e tratamento individualizado dos tumores urológicos, incluindo o câncer de próstata.</p>
+        <p class="proc-nota">O plano considera o estágio da doença, os exames e as prioridades de cada paciente, com decisões baseadas em evidência.</p>
+        <a class="botao botao--linha" data-whats data-msg="Olá, vim do site do Dr. Gustavo e gostaria de informações sobre uma consulta relacionada à urologia oncológica." target="_blank" rel="noopener">Agendar consulta oncológica</a>
+      </div>
+    </article>
+
+    <article class="proc proc--inverso revelar">
+      <div class="proc-visual">
+        <span class="proc-palavra" aria-hidden="true">Laser</span>
+      </div>
+      <div class="painel proc-texto">
+        <span class="rotulo">03.4</span>
+        <h3>Cálculo Renal a Laser</h3>
+        <p>Tratamento minimamente invasivo para fragmentação e remoção de cálculos urinários, conforme a indicação médica.</p>
+        <p class="proc-nota">A escolha da técnica leva em conta o tamanho, a localização e a composição do cálculo.</p>
+        <a class="botao botao--linha" data-whats data-msg="Olá, vim do site do Dr. Gustavo e gostaria de informações sobre uma consulta relacionada a cálculo renal." target="_blank" rel="noopener">Agendar consulta sobre cálculo renal</a>
+      </div>
+    </article>
+  </section>
+
+  <!-- 04 · TECNOLOGIA DA VINCI -->
+  <section id="tecnologia" class="secao secao--video secao--tec">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">04</span>
+      <h2>O robô não opera sozinho.</h2>
+      <p>O sistema cirúrgico da Vinci é uma plataforma comandada pelo cirurgião em todos os momentos. Ele não toma decisões nem realiza movimentos por conta própria: amplia a visão e a precisão de quem opera.</p>
+    </div>
+    <ol class="componentes">
+      <li class="componente revelar">
+        <img class="arte-componente" src="assets/img/comp-console.webp" alt="Console do cirurgião com visor tridimensional e cadeira" loading="lazy">
+        <div class="painel">
+          <span class="componente-num">1</span>
+          <h3>Surgeon Console</h3>
+          <p>Onde o cirurgião se senta e comanda cada movimento, olhando o campo cirúrgico em três dimensões e ampliado.</p>
+        </div>
+      </li>
+      <li class="componente revelar">
+        <img class="arte-componente" src="assets/img/comp-patient.webp" alt="Patient Cart, a base com os braços robóticos" loading="lazy">
+        <div class="painel">
+          <span class="componente-num">2</span>
+          <h3>Patient Cart</h3>
+          <p>Os braços robóticos que seguram os instrumentos articulados e reproduzem, em escala, os movimentos das mãos do cirurgião.</p>
+        </div>
+      </li>
+      <li class="componente revelar">
+        <img class="arte-componente" src="assets/img/comp-vision.webp" alt="Vision Cart, a torre de processamento de imagens" loading="lazy">
+        <div class="painel">
+          <span class="componente-num">3</span>
+          <h3>Vision Cart</h3>
+          <p>A torre que processa as imagens da câmera e as transmite para o console e para a equipe na sala.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 05 · SOBRE -->
+  <section id="sobre" class="secao secao--sobre">
+    <div class="sobre-grade">
+      <figure class="retrato revelar">
+        <img class="arte-retrato" src="assets/img/dr-gustavo.webp" alt="Dr. Gustavo Negromonte, de pijama cirúrgico, ao lado de um sistema robótico da Vinci" loading="lazy" width="1080" height="1321">
+      </figure>
+      <div class="painel revelar">
+        <span class="rotulo">05</span>
+        <h2>Dr. Gustavo Negromonte</h2>
+        <p class="citacao">“Decisão clínica baseada em evidência, com a técnica menos invasiva possível para cada caso.”</p>
+        <dl class="credenciais">
+          <div><dt>Formação</dt><dd>Fellowship em Urologia Oncológica e Cirurgia Robótica, A.C.Camargo Cancer Center (2024)</dd></div>
+          <div><dt>Registro</dt><dd>CRM-PB 10410 · RQE 9212</dd></div>
+          <div><dt>Atendimento</dt><dd>Campina Grande e região, Paraíba</dd></div>
+        </dl>
+        <ul class="lista-linhas lista-linhas--compacta">
+          <li>Formação especializada em urologia oncológica e cirurgia robótica</li>
+          <li>Técnicas cirúrgicas minimamente invasivas</li>
+          <li>Planejamento individualizado do tratamento</li>
+          <li>Decisões clínicas baseadas em evidências</li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- LOCALIZACAO -->
-  <section id="localizacao" class="localizacao">
-    <div class="localizacao-inner">
-      <div class="localizacao-text">
-        <div class="eyebrow">Consultório</div>
-        <h2>Campina Grande</h2>
-        <p>R. Duque de Caxias, 523, Prata, Campina Grande - PB</p>
-        <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-dark">Agendar consulta</a>
+  <!-- 06 · DEPOIMENTOS -->
+  <section id="depoimentos" class="secao secao--branca secao--depo">
+    <div class="painel painel--cabecalho painel--limpo revelar">
+      <span class="rotulo">06</span>
+      <h2>Palavras de pacientes e familiares</h2>
+    </div>
+    <div class="depoimentos">
+      <figure class="painel depo revelar">
+        <blockquote>Médico atencioso, com boa escuta e muito assertivo no tratamento. Recomendo muito.</blockquote>
+        <figcaption>C.D.</figcaption>
+      </figure>
+      <figure class="painel depo revelar">
+        <blockquote>Cirurgia de cálculo renal com ótimo resultado. Profissional altamente competente, de parabéns.</blockquote>
+        <figcaption>M.F.</figcaption>
+      </figure>
+      <figure class="painel depo depo--longo revelar">
+        <blockquote>Ótimo profissional! Sou muito grata a ele pela atenção com a nossa família e pela feliz realização da cirurgia do meu pai, realizada por suas mãos e as de Deus. Que Deus abençoe sempre, muitas felicidades pra ele e sua família.</blockquote>
+        <figcaption>M.O.</figcaption>
+      </figure>
+      <figure class="painel depo revelar">
+        <blockquote>Médico competente, com anos de estudo em São Paulo. Minha família toda é paciente dele.</blockquote>
+        <figcaption>A.M.L.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 07 · CONSULTÓRIO -->
+  <section id="consultorio" class="secao secao--local">
+    <div class="local-grade">
+      <div class="painel revelar">
+        <span class="rotulo">07</span>
+        <h2>Consultório em Campina Grande</h2>
+        <address>R. Duque de Caxias, 523<br>Prata, Campina Grande · PB</address>
+        <p>Atendimento para pacientes de Campina Grande e das cidades próximas. Agende pelo WhatsApp e receba as orientações para a consulta.</p>
+        <div class="acoes">
+          <a class="botao" data-whats target="_blank" rel="noopener">Agendar consulta</a>
+          <a class="botao botao--linha" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Duque+de+Caxias,+523,+Prata,+Campina+Grande+-+PB" target="_blank" rel="noopener">Como chegar</a>
+        </div>
       </div>
-      <div class="mapa-frame">
-        <iframe src="https://www.google.com/maps?q=R.+Duque+de+Caxias,+523+-+Prata,+Campina+Grande+-+PB&output=embed" loading="lazy" title="Mapa do consultório"></iframe>
+      <div class="mapa revelar">
+        <iframe title="Mapa do consultório na R. Duque de Caxias, 523, Campina Grande" src="https://www.google.com/maps?q=R.+Duque+de+Caxias,+523,+Prata,+Campina+Grande+-+PB&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="faq">
-    <div class="faq-inner">
-      <h2 class="center">Perguntas frequentes</h2>
-
-      <div class="eyebrow">HoLEP</div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>A HoLEP é indicada pra qualquer tamanho de próstata?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>Sim. Ao contrário de outras técnicas, o HoLEP não tem restrição quanto ao tamanho da próstata, inclusive nos casos mais volumosos.</div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Qual o tempo de recuperação?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>A maioria dos pacientes retoma as atividades do dia a dia em poucos dias, com desconforto mínimo comparado à cirurgia tradicional.</div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Precisa de internação?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>Sim, porém o tempo costuma ser bem mais curto, normalmente uma noite, contra vários dias na cirurgia aberta.</div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>A cirurgia atende por convênio?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>Consulte a cobertura do seu convênio na consulta. A equipe verifica a autorização antes do procedimento.</div>
-        </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Depois da HoLEP, ainda preciso tomar remédio pra próstata?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>Na grande maioria dos casos, não. O procedimento remove o tecido obstrutivo e a necessidade de medicação contínua desaparece.</div>
-        </div>
+  <!-- 08 · PERGUNTAS FREQUENTES (respostas a validar pelo médico antes de publicar) -->
+  <section id="duvidas" class="secao secao--branca secao--faq" hidden>
+    <div class="faq-grade">
+      <div class="painel painel--limpo faq-cabecalho revelar">
+        <span class="rotulo">08</span>
+        <h2>Perguntas frequentes</h2>
+        <p>Informações gerais. A indicação de qualquer tratamento depende de consulta e exames.</p>
       </div>
-
-      <div class="eyebrow">Cirurgia Robótica</div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Cirurgia robótica é muito mais cara que a tradicional?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>O valor varia por caso e convênio. Na consulta, a equipe apresenta as opções de cobertura e custos com transparência.</div>
+      <div class="faq">
+        <div class="faq-grupo revelar">
+          <h3>HoLEP</h3>
+          <details>
+            <summary>A HoLEP é indicada para qualquer tamanho de próstata?</summary>
+            <p>A HoLEP pode ser realizada em próstatas de tamanhos variados, inclusive nas muito volumosas, que antes costumavam exigir cirurgia aberta. A indicação, porém, depende dos exames e da avaliação clínica de cada paciente.</p>
+          </details>
+          <details>
+            <summary>Qual o tempo de recuperação?</summary>
+            <p>Varia de pessoa para pessoa. Como não há incisões externas, a recuperação tende a ser mais tranquila do que a de uma cirurgia aberta. As orientações sobre esforço físico, sonda e retorno ao trabalho são passadas de forma individual.</p>
+          </details>
+          <details>
+            <summary>Precisa de internação?</summary>
+            <p>Normalmente há uma internação curta. A duração é definida pela equipe conforme a evolução de cada paciente após o procedimento.</p>
+          </details>
+          <details>
+            <summary>A cirurgia atende por convênio?</summary>
+            <p>A cobertura depende do seu plano de saúde e da indicação. Fale com a equipe pelo WhatsApp para verificar as possibilidades no seu caso.</p>
+          </details>
+          <details>
+            <summary>Depois da HoLEP, ainda preciso tomar remédio para próstata?</summary>
+            <p>Muitos pacientes conseguem suspender os medicamentos para a próstata após a cirurgia, mas essa decisão é tomada no acompanhamento pós-operatório.</p>
+          </details>
         </div>
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Como funciona o procedimento com o robô?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>O cirurgião opera os braços robóticos a partir de um console de alta precisão, com visão 3D ampliada. O robô não decide nada sozinho, apenas traduz os movimentos do médico com mais precisão.</div>
+        <div class="faq-grupo revelar">
+          <h3>Cirurgia Robótica</h3>
+          <details>
+            <summary>Cirurgia robótica é muito mais cara que a tradicional?</summary>
+            <p>Os custos variam conforme o hospital, o procedimento e a cobertura do plano. Na consulta, você recebe as informações sobre as opções disponíveis para o seu caso.</p>
+          </details>
+          <details>
+            <summary>Como funciona o procedimento com o robô?</summary>
+            <p>O cirurgião opera sentado no console, com visão tridimensional ampliada, e comanda instrumentos articulados que reproduzem os movimentos das suas mãos. O robô não se move sozinho: cada movimento é feito pelo cirurgião.</p>
+          </details>
         </div>
-      </div>
-
-      <div class="eyebrow">Cálculo Renal</div>
-      <div class="faq-list faq-list-last">
-        <div class="faq-item">
-          <button type="button" class="faq-question" aria-expanded="false">
-            <span>Já tratei a crise no pronto-socorro, ainda preciso de cirurgia?</span>
-            <span class="faq-symbol">+</span>
-          </button>
-          <div class="faq-answer" hidden>Depende do tamanho e posição do cálculo. Resolver a dor não elimina a pedra, uma avaliação de imagem indica se o tratamento definitivo é necessário para evitar recorrência.</div>
+        <div class="faq-grupo revelar">
+          <h3>Cálculo Renal</h3>
+          <details>
+            <summary>Já tratei a crise no pronto-socorro, ainda preciso de cirurgia?</summary>
+            <p>O atendimento no pronto-socorro alivia a dor, mas nem sempre resolve o cálculo. Dependendo do tamanho e da localização, pode ser necessário acompanhamento ou um procedimento. Por isso, vale passar por uma avaliação urológica depois da crise.</p>
+          </details>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA FINAL -->
-  <section class="cta-final">
-    <div class="cta-final-inner">
+  <!-- 09 · CTA FINAL E CONTATO -->
+  <section id="contato" class="secao secao--contato secao--video">
+    <img class="arte arte--fundo arte--suave" src="assets/img/bracos.webp" alt="" loading="lazy">
+    <div class="painel painel--form revelar">
+      <span class="rotulo">09</span>
       <h2>A técnica menos invasiva possível, para o seu caso.</h2>
-      <p>Cirurgia robótica, HoLEP ou tratamento a laser para cálculo renal. Fale com o Dr. Gustavo Negromonte.</p>
-      <a href="https://wa.me/5583999463504?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener" class="btn btn-accent btn-lg">Falar no WhatsApp</a>
+      <p>Conheça as possibilidades de tratamento e converse com o Dr. Gustavo Negromonte.</p>
+      <a class="botao botao--grande" data-whats target="_blank" rel="noopener">Agendar consulta pelo WhatsApp</a>
+
+      <form class="form" novalidate>
+        <p class="form-intro campo--inteiro">Prefere que a equipe entre em contato? Deixe seus dados. Não envie exames ou informações clínicas por aqui.</p>
+        <div class="campo">
+          <label for="f-nome">Nome</label>
+          <input id="f-nome" name="nome" autocomplete="name" required>
+        </div>
+        <div class="campo">
+          <label for="f-tel">Telefone</label>
+          <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(83) 9 0000-0000" required>
+        </div>
+        <div class="campo campo--inteiro">
+          <label for="f-proc">Procedimento de interesse <span>(opcional)</span></label>
+          <select id="f-proc" name="procedimento">
+            <option value="">Selecione</option>
+            <option>Cirurgia robótica</option>
+            <option>HoLEP · próstata aumentada</option>
+            <option>Urologia oncológica</option>
+            <option>Cálculo renal a laser</option>
+            <option>Outro / ainda não sei</option>
+          </select>
+        </div>
+        <fieldset class="campo campo--inteiro opcoes">
+          <legend>Preferência de contato</legend>
+          <label><input type="radio" name="preferencia" value="WhatsApp" checked> WhatsApp</label>
+          <label><input type="radio" name="preferencia" value="Ligação"> Ligação</label>
+        </fieldset>
+        <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="botao botao--linha campo--inteiro">Enviar</button>
+        <p class="form-status campo--inteiro" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="footer-inner">
+<footer class="rodape">
+  <div class="rodape-grade">
     <div>
-      <div class="footer-name">Dr. Gustavo Negromonte</div>
-      <div class="footer-text">CRM-PB 10410 / RQE 9212</div>
+      <span class="marca-texto"><b>Dr. Gustavo</b> <span>Negromonte</span></span>
+      <p>Urologia Oncológica e Cirurgia Robótica</p>
     </div>
     <div>
-      <div class="eyebrow eyebrow-light">Consultório</div>
-      <div class="footer-text">R. Duque de Caxias, 523, Prata<br>Campina Grande - PB</div>
+      <p>Responsável técnico: Dr. Gustavo Negromonte<br>CRM-PB 10410 · RQE 9212</p>
     </div>
     <div>
-      <div class="eyebrow eyebrow-light">Redes sociais</div>
-      <a href="https://instagram.com/drgustavonegromonte" target="_blank" rel="noopener" class="footer-text footer-link">@drgustavonegromonte</a>
+      <p>R. Duque de Caxias, 523, Prata<br>Campina Grande · PB</p>
+    </div>
+    <div>
+      <p><a data-whats target="_blank" rel="noopener">WhatsApp (83) 99946-3504</a><br><a href="privacidade.html">Política de privacidade</a></p>
     </div>
   </div>
-  <div class="footer-bottom">© <span id="year"></span> Dr. Gustavo Negromonte. Todos os direitos reservados.</div>
+  <p class="rodape-fim">© <span data-ano></span> Dr. Gustavo Negromonte. As informações deste site têm caráter informativo e não substituem a consulta médica.</p>
 </footer>
 
-<script src="main.js"></script>
+<a class="whats" data-whats target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
