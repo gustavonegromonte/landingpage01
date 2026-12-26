@@ -184,6 +184,7 @@ p { margin: 0 0 1em; color: var(--texto-suave); text-wrap: pretty; }
   -webkit-background-clip: text; background-clip: text;
   user-select: none;
 }
+.arte-proc { display: block; width: auto; height: auto; max-width: min(100%, 600px); max-height: 500px; }
 .proc-texto { background: var(--fundo); border-color: transparent; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; }
 .proc-nota { font-size: .94em; padding-left: 14px; border-left: 2px solid var(--cinza-claro); }
 
@@ -331,6 +332,7 @@ address { font: 600 clamp(20px, 1.6vw, 24px)/1.4 var(--fonte-titulo); font-style
   .proc, .proc--inverso { grid-template-columns: 1fr; gap: 0; }
   .proc--inverso .proc-visual { order: 0; }
   .proc-visual { min-height: 0; }
+  .arte-proc { max-width: min(100%, 460px); max-height: 340px; margin-bottom: 20px; }
   .proc-palavra { font-size: clamp(72px, 24vw, 140px); margin-bottom: -.2em; }
   .componentes { grid-template-columns: 1fr; gap: 36px; }
   .arte-componente { height: 260px; }
