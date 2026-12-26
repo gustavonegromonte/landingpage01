@@ -150,16 +150,13 @@
   /* ── WhatsApp: cada botão pode ter sua própria mensagem (data-msg) ────── */
   document.querySelectorAll("[data-whats]").forEach((a) => { a.href = linkWhats(a.dataset.msg); });
 
-  /* ── Formulário ───────────────────────────────────────────────────────── */
+  /* ── Formulário: só WhatsApp ───────────────────────────────────────────────────────── */
   const form = document.querySelector(".form");
-  if (form && S.contato) {
+  if (form) {
     const status = form.querySelector(".form-status");
-    const botao = form.querySelector("button[type=submit]");
-    const temEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(S.contato.email || "") || !!S.contato.web3formsChave;
     const avisar = (txt, tipo) => { status.textContent = txt; status.className = `form-status campo--inteiro ${tipo || ""}`; };
-    if (!temEmail) botao.textContent = "Enviar pelo WhatsApp";
 
-    form.addEventListener("submit", async (ev) => {
+    form.addEventListener("submit", (ev) => {
       ev.preventDefault();
       if (form.elements._honey.value) return; // robô
       let valido = true;
@@ -173,48 +170,15 @@
       const dados = Object.fromEntries(new FormData(form));
       delete dados._honey;
 
-      // E-mail ainda não configurado: os dados seguem pelo WhatsApp, o canal principal.
-      if (!temEmail) {
-        const linhas = [
-          "Olá, vim do site do Dr. Gustavo Negromonte e gostaria de agendar uma consulta.",
-          `Nome: ${dados.nome}`,
-          `Telefone: ${dados.telefone}`,
-          dados.procedimento ? `Interesse: ${dados.procedimento}` : "",
-          `Prefiro contato por: ${dados.preferencia}`,
-        ].filter(Boolean);
-        window.open(linkWhats(linhas.join("\n")), "_blank", "noopener");
-        avisar("Abrimos o WhatsApp com seus dados. É só enviar a mensagem.", "ok");
-        return;
-      }
-
-      const assunto = S.contato.assunto || `Novo contato pelo site ${S.nome || ""}`;
-      let url, corpo;
-      if (S.contato.web3formsChave) {
-        url = "https://api.web3forms.com/submit";
-        corpo = { access_key: S.contato.web3formsChave, subject: assunto, from_name: S.nome, ...dados };
-      } else {
-        url = `https://formsubmit.co/ajax/${encodeURIComponent(S.contato.email)}`;
-        corpo = { _subject: assunto, _template: "table", _captcha: "false", ...dados };
-      }
-
-      botao.disabled = true;
-      avisar("Enviando…");
-      try {
-        const r = await fetch(url, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(corpo),
-        });
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok || j.success === false || j.success === "false") throw new Error(j.message || r.status);
-        form.reset();
-        avisar("Recebemos seu contato. A equipe vai falar com você em breve.", "ok");
-      } catch (e) {
-        console.warn("Falha no envio do formulário:", e);
-        avisar("Não foi possível enviar agora. Fale com a equipe pelo WhatsApp.", "falha");
-      } finally {
-        botao.disabled = false;
-      }
+      const linhas = [
+        "Olá, vim do site do Dr. Gustavo Negromonte e gostaria de agendar uma consulta.",
+        `Nome: ${dados.nome}`,
+        `Telefone: ${dados.telefone}`,
+        dados.procedimento ? `Interesse: ${dados.procedimento}` : "",
+        `Prefiro contato por: ${dados.preferencia}`,
+      ].filter(Boolean);
+      window.open(linkWhats(linhas.join("\n")), "_blank", "noopener");
+      avisar("Abrimos o WhatsApp com seus dados. É só enviar a mensagem.", "ok");
     });
   }
 })();
